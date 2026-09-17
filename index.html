@@ -1,25 +1,227 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name</title>
+
+  <title>Yaning Geng | Academic Homepage</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Roboto, Helvetica, Arial, sans-serif;
+      color: #222;
+      background: #fafafa;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+
+    header {
+      margin-bottom: 50px;
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: #555;
+      margin-bottom: 18px;
+    }
+
+    .links a {
+      margin-right: 18px;
+      text-decoration: none;
+      color: #2563eb;
+      font-weight: 500;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 42px;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 8px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #eef2ff;
+      color: #3730a3;
+      padding: 6px 10px;
+      margin: 4px 6px 4px 0;
+      border-radius: 6px;
+      font-size: 0.92rem;
+    }
+
+    .project {
+      margin-bottom: 22px;
+    }
+
+    .project-title {
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+
+    .muted {
+      color: #666;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .container {
+        padding: 36px 18px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-  <h1>Yaning Geng</h1>
 
-  <p>Graduate Student</p>
+  <div class="container">
 
-  <h2>Research Interests</h2>
-  <p>
-    Robot Learning, Robotic Manipulation, Learning from Demonstration,
-    Demonstration Augmentation, Motion Retargeting,
-    Contact-Rich Manipulation, Gaussian Splatting,
-    Embodied AI, Sim-to-Real Transfer
-  </p>
+    <header>
+      <h1>Yaning Geng</h1>
 
-  <h2>Contact</h2>
-  <p>Email: e126221271@stu.ahu.edu.cn</p>
+      <div class="subtitle">
+        Graduate Student · Robot Learning · Robotic Manipulation
+      </div>
+
+      <div class="links">
+        <a href="mailto:your_email@university.edu">Email</a>
+        <a href="https://github.com/an52000" target="_blank">GitHub</a>
+      </div>
+    </header>
+
+
+    <section>
+      <h2>About Me</h2>
+
+      <p>
+        I am a graduate student interested in robot learning,
+        robotic manipulation, and data generation for embodied AI.
+        My current research focuses on learning from limited demonstrations
+        and generating diverse robot manipulation data with geometric,
+        physical, and visual consistency.
+      </p>
+    </section>
+
+
+    <section>
+      <h2>Research Interests</h2>
+
+      <span class="tag">Robot Learning</span>
+      <span class="tag">Robotic Manipulation</span>
+      <span class="tag">Learning from Demonstration</span>
+      <span class="tag">Demonstration Augmentation</span>
+      <span class="tag">Motion Retargeting</span>
+      <span class="tag">Contact-Rich Manipulation</span>
+      <span class="tag">Physics-Aware Robotics</span>
+      <span class="tag">Gaussian Splatting</span>
+      <span class="tag">Embodied AI</span>
+      <span class="tag">Sim-to-Real Transfer</span>
+    </section>
+
+
+    <section>
+      <h2>Current Research</h2>
+
+      <div class="project">
+        <div class="project-title">
+          One-Demo-to-Many-Demos for Robot Manipulation
+        </div>
+
+        <p class="muted">
+          Exploring methods for generating diverse robot demonstrations
+          from one or a few source demonstrations through trajectory
+          adaptation, scene variation, motion retargeting, contact-aware
+          constraints, and physics-consistent validation.
+        </p>
+      </div>
+
+      <div class="project">
+        <div class="project-title">
+          URDF-Driven Gaussian Robot Representation
+        </div>
+
+        <p class="muted">
+          Investigating link-wise Gaussian representations driven by
+          robot kinematics for articulated robot rendering and
+          demonstration synthesis.
+        </p>
+      </div>
+    </section>
+
+
+    <section>
+      <h2>Selected Topics</h2>
+
+      <p>
+        One-shot imitation learning · Synthetic demonstration generation ·
+        Contact-aware manipulation · Physics-aware data generation ·
+        3D scene reconstruction · Gaussian Splatting ·
+        Cross-embodiment transfer · Simulation-to-real transfer
+      </p>
+    </section>
+
+
+    <section>
+      <h2>Publications</h2>
+
+      <p class="muted">
+        Publications will be added here.
+      </p>
+    </section>
+
+
+    <section>
+      <h2>Contact</h2>
+
+      <p>
+        Email:
+        <a href="mailto:your_email@university.edu">
+          e126221271@stu.ahu.edu.cn
+        </a>
+      </p>
+    </section>
+
+
+    <footer>
+      Last updated: 2026
+    </footer>
+
+  </div>
+
 </body>
 </html>
