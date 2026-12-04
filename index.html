@@ -5,7 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Yaning Geng | Academic Homepage</title>
+  <meta name="description"
+        content="Wenjun Li - Research in Robot Learning, Robotic Manipulation, 3D Gaussian Splatting and Simulation.">
+
+  <title>Wenjun Li | Academic Homepage</title>
 
   <style>
     * {
@@ -14,11 +17,11 @@
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
-                   Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: #222;
       background: #fafafa;
-      line-height: 1.7;
+      line-height: 1.75;
     }
 
     .container {
@@ -28,16 +31,17 @@
     }
 
     header {
-      margin-bottom: 50px;
+      margin-bottom: 48px;
     }
 
     h1 {
       font-size: 2.6rem;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
+      letter-spacing: -1px;
     }
 
     .subtitle {
-      font-size: 1.15rem;
+      font-size: 1.1rem;
       color: #555;
       margin-bottom: 18px;
     }
@@ -58,7 +62,7 @@
     }
 
     h2 {
-      font-size: 1.45rem;
+      font-size: 1.4rem;
       margin-bottom: 14px;
       border-bottom: 1px solid #ddd;
       padding-bottom: 8px;
@@ -68,14 +72,14 @@
       display: inline-block;
       background: #eef2ff;
       color: #3730a3;
-      padding: 6px 10px;
-      margin: 4px 6px 4px 0;
-      border-radius: 6px;
-      font-size: 0.92rem;
+      padding: 5px 10px;
+      margin: 4px 5px 4px 0;
+      border-radius: 5px;
+      font-size: 0.9rem;
     }
 
     .project {
-      margin-bottom: 22px;
+      margin-bottom: 26px;
     }
 
     .project-title {
@@ -109,119 +113,141 @@
 
 <body>
 
-  <div class="container">
+<div class="container">
 
-    <header>
-      <h1>Yaning Geng</h1>
+  <header>
+    <h1>Wenjun Li</h1>
 
-      <div class="subtitle">
-        Graduate Student · Robot Learning · Robotic Manipulation
+    <div class="subtitle">
+      Graduate Student · Robot Learning · 3D Scene Representation
+    </div>
+
+    <div class="links">
+      <a href="mailto:e126221271@stu.ahu.edu.cn">Email</a>
+
+      <a href="https://github.com/an52000"
+         target="_blank"
+         rel="noopener noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+
+    <p>
+      I am a graduate student interested in robot learning,
+      robotic manipulation, and 3D scene representation.
+
+      My research focuses on generating diverse robot manipulation
+      demonstrations through object pose variation and trajectory
+      generation, as well as developing unified 3D Gaussian Splatting
+      representations for dynamic manipulation scenes and
+      simulation-based evaluation.
+    </p>
+  </section>
+
+  <section>
+    <h2>Research Interests</h2>
+
+    <span class="tag">Robot Learning</span>
+    <span class="tag">Robotic Manipulation</span>
+    <span class="tag">Demonstration Generation</span>
+    <span class="tag">Trajectory Generation</span>
+    <span class="tag">Object Pose Estimation</span>
+    <span class="tag">3D Gaussian Splatting</span>
+    <span class="tag">Dynamic Scene Representation</span>
+    <span class="tag">Neural Rendering</span>
+    <span class="tag">Physics Simulation</span>
+    <span class="tag">Sim-to-Real</span>
+
+  </section>
+
+  <section>
+    <h2>Current Research</h2>
+
+    <div class="project">
+
+      <div class="project-title">
+        Multi-object and Multi-pose Manipulation Data Generation
       </div>
-
-      <div class="links">
-        <a href="mailto:your_email@university.edu">Email</a>
-        <a href="https://github.com/an52000" target="_blank">GitHub</a>
-      </div>
-    </header>
-
-
-    <section>
-      <h2>About Me</h2>
-
-      <p>
-        I am a graduate student interested in robot learning,
-        robotic manipulation, and data generation for embodied AI.
-        My current research focuses on learning from limited demonstrations
-        and generating diverse robot manipulation data with geometric,
-        physical, and visual consistency.
-      </p>
-    </section>
-
-
-    <section>
-      <h2>Research Interests</h2>
-
-      <span class="tag">Robot Learning</span>
-      <span class="tag">Robotic Manipulation</span>
-      <span class="tag">Learning from Demonstration</span>
-      <span class="tag">Demonstration Augmentation</span>
-      <span class="tag">Motion Retargeting</span>
-      <span class="tag">Contact-Rich Manipulation</span>
-      <span class="tag">Physics-Aware Robotics</span>
-      <span class="tag">Gaussian Splatting</span>
-      <span class="tag">Embodied AI</span>
-      <span class="tag">Sim-to-Real Transfer</span>
-    </section>
-
-
-    <section>
-      <h2>Current Research</h2>
-
-      <div class="project">
-        <div class="project-title">
-          One-Demo-to-Many-Demos for Robot Manipulation
-        </div>
-
-        <p class="muted">
-          Exploring methods for generating diverse robot demonstrations
-          from one or a few source demonstrations through trajectory
-          adaptation, scene variation, motion retargeting, contact-aware
-          constraints, and physics-consistent validation.
-        </p>
-      </div>
-
-      <div class="project">
-        <div class="project-title">
-          URDF-Driven Gaussian Robot Representation
-        </div>
-
-        <p class="muted">
-          Investigating link-wise Gaussian representations driven by
-          robot kinematics for articulated robot rendering and
-          demonstration synthesis.
-        </p>
-      </div>
-    </section>
-
-
-    <section>
-      <h2>Selected Topics</h2>
-
-      <p>
-        One-shot imitation learning · Synthetic demonstration generation ·
-        Contact-aware manipulation · Physics-aware data generation ·
-        3D scene reconstruction · Gaussian Splatting ·
-        Cross-embodiment transfer · Simulation-to-real transfer
-      </p>
-    </section>
-
-
-    <section>
-      <h2>Publications</h2>
 
       <p class="muted">
-        Publications will be added here.
+        Exploring methods to generate diverse robot manipulation
+        demonstrations by varying object identities, initial poses,
+        spatial configurations, and motion trajectories.
+
+        The goal is to expand limited demonstrations into diverse
+        manipulation sequences while maintaining geometric and
+        temporal consistency.
       </p>
-    </section>
 
+    </div>
 
-    <section>
-      <h2>Contact</h2>
+    <div class="project">
 
-      <p>
-        Email:
-        <a href="mailto:your_email@university.edu">
-          e126221271@stu.ahu.edu.cn
-        </a>
+      <div class="project-title">
+        Unified 3D Gaussian Splatting for Manipulation Scenes
+      </div>
+
+      <p class="muted">
+        Investigating unified 3D Gaussian representations for
+        backgrounds, robot models, and multiple objects.
+
+        The research focuses on geometry-aware scene representation,
+        appearance modeling, trajectory-driven rendering, and
+        visual consistency evaluation against physics-based
+        simulation environments.
       </p>
-    </section>
 
+    </div>
 
-    <footer>
-      Last updated: 2026
-    </footer>
+  </section>
 
-  </div>
+  <section>
+    <h2>Technical Interests</h2>
+
+    <p>
+      3D Reconstruction · Gaussian Splatting · Mesh-based Modeling ·
+      Inverse Rendering · Object Pose Transformation ·
+      Motion Planning · MuJoCo · Robot Kinematics ·
+      Simulation-based Rendering
+    </p>
+
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+
+    <p class="muted">
+      No publications listed yet.
+    </p>
+
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+
+    <p>
+      Email:
+      <a href="mailto:e126221271@stu.ahu.edu.cn">
+        e126221271@stu.ahu.edu.cn
+      </a>
+    </p>
+
+    <p>
+      GitHub:
+      <a href="https://github.com/an52000">
+        github.com/an52000
+      </a>
+    </p>
+
+  </section>
+
+  <footer>
+    Last updated: December 2026
+  </footer>
+
+</div>
 
 </body>
 </html>
